@@ -1,6 +1,6 @@
 # Raspberry Pi Zero W Air Quality Tracker
 
-A local web dashboard for indoor air quality readings from a BME280 environmental sensor and a PMSA003I particulate sensor. The project code was AI-generated; the project planning, component sourcing, and physical design were done by the project creator.
+A local web dashboard for indoor air quality readings from a BME280 environmental sensor and a PMSA003I particulate sensor. The project code was AI-generated along with helping me make the github page; the project planning, component sourcing, and physical design were done by the project creator.
 
 ## Features
 
